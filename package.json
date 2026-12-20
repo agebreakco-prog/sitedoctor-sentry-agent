@@ -1,0 +1,1 @@
+{"name":"sitedoctor-agent","version":"1.0.0","type":"module","description":"Web page audit agent traced with Sentry Agent Tracing","scripts":{"audit":"node agent.js","test":"node test.js"},"license":"MIT","dependencies":{"@sentry/node":"^11"}}
