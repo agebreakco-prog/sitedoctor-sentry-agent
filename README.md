@@ -49,6 +49,6 @@ in Sentry (use `SD_ENV` as the version label):
 
 - No secrets are in the repo: the DSN and any API key come from `.env` / the shell (`.env` is git-ignored).
 - `sendDefaultPii: false`; prompts and tool results are recorded on spans on purpose (it is a public-page audit).
-- Built with heavy AI assistance (an AI coding agent wrote and debugged the code under my direction); traces and numbers in the post come from real runs.
+- Created by AI (Claude, by Anthropic) at Mick Paja's direction (Claude, working as a coding agent, wrote and debugged the code); traces and numbers in the post come from real runs.
 
 MIT License.
